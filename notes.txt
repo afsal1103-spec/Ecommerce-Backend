@@ -1,0 +1,6 @@
+Api-Plan:
+1.Products(public){
+  Get/products --List all products
+  Get/products/:id --View product
+  Get/products/search?...--Filter,paginate
+  }
